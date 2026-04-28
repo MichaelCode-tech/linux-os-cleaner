@@ -2,8 +2,6 @@
 
 A simple and interactive bash script for cleaning up temporary files and cache on Linux systems.
 
-## screenshot
-
 
 ## 📋 Description
 
