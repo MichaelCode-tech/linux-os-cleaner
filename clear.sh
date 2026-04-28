@@ -1,5 +1,5 @@
 #!/bin/bash
-
+#tool created by MichaelCode-tech
 CHOICE=$(whiptail --title "Linux Cleaner" \
 --menu "Select what you want to clean" 15 60 4 \
 "1" "Clean /tmp" \
